@@ -18,8 +18,8 @@ author_profile: true
 <br> [[Paper](../files/26-PR stHGNN- Deciphering spatial transcriptomics data via dual hypergraph learning enhancement.pdf)]
 *<span style="color:red">PR, JCR Q1, IF=9.1</span>*
 
-1. Jinke Wu<sup>\#</sup>, Yifan Wang<sup>\#</sup>, **Siyu Yi<sup>\*</sup>**, Caiyang Yu, Ziyue Qiao, Nan Yin, Jiancheng Lv, and Wei Ju<sup>\*</sup> (2026). scGTN: Deep Siamese Graph Transformer Network for Single-cell RNA Sequencing Clustering. In *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence*, 3115-3123.
-<br> [[Paper](https://www.ijcai.org/proceedings/2026/0346.pdf)] [[DOI](https://doi.org/10.24963/ijcai.2026/346)]
+1. Jinke Wu, Yifan Wang, **Siyu Yi<sup>\*</sup>**, Caiyang Yu, Ziyue Qiao, Nan Yin, Jiancheng Lv, and Wei Ju<sup>\*</sup> (2026). scGTN: Deep siamese graph transformer network for single-cell RNA sequencing clustering. In *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence*, 3115-3123.
+<br> [[Paper](https://www.ijcai.org/proceedings/2026/0346.pdf)]
 *<span style="color:red">IJCAI, CCF-A</span>*
 
 1. Wei Ju, Wei Zhang, **Siyu Yi<sup>\*</sup>**, Zhengyang Mao, Yifan Wang, Jingyang Yuan, Zhiping Xiao, Ziyue Qiao, Ming Zhang<sup>\*</sup> (2026). Identifying and correcting label noise for robust GNNs via influence contradiction. *Accepted by the 43rd International Conference on Machine Learning*.
