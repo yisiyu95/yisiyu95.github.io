@@ -20,7 +20,7 @@ author_profile: true
 
 1. Jinke Wu, Yifan Wang, **Siyu Yi<sup>\*</sup>**, Caiyang Yu, Ziyue Qiao, Nan Yin, Jiancheng Lv, and Wei Ju<sup>\*</sup> (2026). scGTN: Deep siamese graph transformer network for single-cell RNA sequencing clustering. In *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence*, 3115-3123.
 <br> [[Paper](https://www.ijcai.org/proceedings/2026/0346.pdf)]
-*<span style="color:red">IJCAI, CCF-A</span>*
+*<span style="color:red">IJCAI, CCF-B</span>*
 
 1. Wei Ju, Wei Zhang, **Siyu Yi<sup>\*</sup>**, Zhengyang Mao, Yifan Wang, Jingyang Yuan, Zhiping Xiao, Ziyue Qiao, Ming Zhang<sup>\*</sup> (2026). Identifying and correcting label noise for robust GNNs via influence contradiction. *Accepted by the 43rd International Conference on Machine Learning*.
 <br> [[Paper](../files/26-ICML Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction.pdf)] 
