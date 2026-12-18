@@ -26,6 +26,7 @@ Reviewer
 
 <span style="color:red"> 📢 What’s New</span>
 ====
+* **2026.12**: Three papers have been accepted by ***ICLR 2027*** !!
 * **2026.09**: One paper has been accepted by ***Bioinformatics*** !!
 * **2026.08**: One paper has been accepted by ***Artificial Intelligence*** !!
 * **2026.08**: One paper has been accepted by ***Pattern Recognition*** !!
@@ -51,10 +52,6 @@ Selected Publications [[See All](https://yisiyu95.github.io/publications/)]
 1. **Siyu Yi**, Wei Zhang, Zhengyang Mao, Yongdao Zhou, Ziyue Qiao, Li Shen, Dacheng Tao, Jiancheng Lv, and Wei Ju (2026). Evidence-guided learning against noisy and sparse labels on graphs. *Artificial Intelligence*, 360, 104608.
 <br> [[Paper](../files/26.09.02-AIJ Evidence-guided learning against noisy and sparse labels on graphs.pdf)]
 *<span style="color:red">AIJ, CCF-A, JCR Q1, IF=4.7</span>*
-
-1. Jinke Wu<sup>\#</sup>, Yifan Wang<sup>\#</sup>, **Siyu Yi<sup>\*</sup>**, Caiyang Yu, Ziyue Qiao, Nan Yin, Jiancheng Lv, and Wei Ju<sup>\*</sup> (2026). scGTN: Deep Siamese Graph Transformer Network for Single-cell RNA Sequencing Clustering. In *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence*, 3115-3123.
-<br> [[Paper](https://www.ijcai.org/proceedings/2026/0346.pdf)] [[DOI](https://doi.org/10.24963/ijcai.2026/346)]
-*<span style="color:red">IJCAI, CCF-A</span>*
 
 1. Wei Ju, Wei Zhang, **Siyu Yi<sup>\*</sup>**, Zhengyang Mao, Yifan Wang, Jingyang Yuan, Zhiping Xiao, Ziyue Qiao, Ming Zhang<sup>\*</sup> (2026). Identifying and correcting label noise for robust GNNs via influence contradiction. *Accepted by the 43rd International Conference on Machine Learning*.
 <br> [[Paper](../files/26-ICML Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction.pdf)] *<span style="color:red">ICML, CCF-A</span>*
