@@ -26,7 +26,6 @@ author_profile: true
 <br> [[Paper](../files/26-ICLR Oral 3102_Compactness and Consistency-A conjoint framework for deep graph clustering)]
 *<span style="color:red">ICLR, CCF-A</span>*
 
-
 1. Wei Ju, **Siyu Yi<sup>\*</sup>**, Zhengyang Mao, Yifang Qin, Yifan Wang, Zhiping Xiao, Yiwei Fu, Ziyue Qiao, Ming Zhang<sup>\*</sup> (2026). Long-tailed recognition of evidential experts for graph-level classification. *Accepted by the ACM on Web Conference 2026*. 
 <br> [[Paper](../files/26-WWW Long-Tailed Recognition of Evidential Experts for Graph-level Classification)]
 *<span style="color:red">WWW, CCF-A</span>*
