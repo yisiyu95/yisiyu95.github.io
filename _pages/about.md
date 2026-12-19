@@ -27,6 +27,7 @@ Reviewer
 <span style="color:red"> 📢 What’s New</span>
 ====
 * **2026.12**: Three papers have been accepted by ***ICLR 2027*** !!
+* **2026.12**: One paper has been accepted by ***AAAI 2027*** !!
 * **2026.09**: One paper has been accepted by ***Bioinformatics*** !!
 * **2026.08**: One paper has been accepted by ***Artificial Intelligence*** !!
 * **2026.08**: One paper has been accepted by ***Pattern Recognition*** !!
